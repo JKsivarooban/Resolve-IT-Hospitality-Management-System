@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resolve IT – Management | NEAM Health Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="management">
+  <header class="topbar" id="topbar"></header>
+
+  <main class="container">
+    <div class="page-head">
+      <div>
+        <h1>Management Dashboard</h1>
+        <p>Allocate each complaint to the right resolver and monitor progress.</p>
+      </div>
+      <button class="btn" id="autoBtn">Auto-assign new complaints</button>
+    </div>
+
+    <section class="stats" id="stats"></section>
+
+    <section class="card">
+      <h3>All complaints</h3>
+      <div class="toolbar">
+        <input class="grow" id="search" placeholder="Search by ID, patient, room or title">
+        <select id="fStatus"></select>
+        <select id="fCat"></select>
+      </div>
+      <div class="table-wrap">
+        <table class="tbl">
+          <thead>
+            <tr>
+              <th>ID</th><th>Patient / Location</th><th>Complaint</th><th>Priority</th>
+              <th>Status</th><th>Resolver</th><th>Feedback</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Resolver performance</h3>
+      <div class="table-wrap">
+        <table class="tbl" id="perf" style="min-width:600px"></table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

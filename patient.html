@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resolve IT – Patient | NEAM Health Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="patient">
+  <header class="topbar" id="topbar"></header>
+
+  <main class="container">
+    <div class="page-head">
+      <div>
+        <h1>My Complaints</h1>
+        <p>Raise an issue and track it until it is resolved.</p>
+      </div>
+      <button class="btn" id="openForm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+        New Complaint
+      </button>
+    </div>
+
+    <section class="stats" id="stats"></section>
+
+    <div class="card" style="padding:14px">
+      <div class="toolbar" style="margin:0">
+        <input class="grow" id="search" placeholder="Track by complaint ID, title or category (e.g. RIT-1001)">
+        <select id="fStatus"></select>
+      </div>
+    </div>
+
+    <div id="list"></div>
+  </main>
+
+  <!-- New complaint modal -->
+  <div class="modal-backdrop" id="modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-labelledby="modalTitle">
+      <h2 id="modalTitle">Submit New Complaint</h2>
+      <p class="sub">Fill in the details below to submit a new complaint. All fields are required.</p>
+      <form id="complaintForm">
+        <div class="field">
+          <label for="patientName">Patient</label>
+          <input id="patientName" readonly>
+        </div>
+        <div class="field">
+          <label for="title">Title</label>
+          <input id="title" name="title" maxlength="80" placeholder="Brief title of the complaint" required>
+        </div>
+        <div class="field">
+          <label for="description">Description</label>
+          <textarea id="description" name="description" placeholder="Detailed description of the complaint" required></textarea>
+        </div>
+        <div class="two-col">
+          <div class="field">
+            <label for="category">Category</label>
+            <select id="category" name="category" required></select>
+          </div>
+          <div class="field">
+            <label for="priority">Priority</label>
+            <select id="priority" name="priority"></select>
+          </div>
+        </div>
+        <div class="two-col">
+          <div class="field">
+            <label for="ward">Ward</label>
+            <select id="ward" name="ward"></select>
+          </div>
+          <div class="field">
+            <label for="room">Room / Bed no.</label>
+            <input id="room" name="room" placeholder="e.g. 204" required>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" id="cancelForm">Cancel</button>
+          <button type="submit" class="btn">Submit Complaint</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
