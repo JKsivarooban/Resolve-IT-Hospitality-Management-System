@@ -1,9 +1,4 @@
-/* =====================================================
-   Resolve IT – NEAM Health Care
-   One stylesheet shared by all pages.
-   Look: clean black & white, soft grey inputs, rounded
-   cards (inspired by the NEAM sample screens).
-   ===================================================== */
+
 :root {
   --primary: #030213;
   --primary-hover: #1c1b2e;
@@ -168,7 +163,7 @@ summary { cursor: pointer; font-weight: 500; }
 
 /* ---------- Login page ---------- */
 body.login-page { min-height: 100vh; position: relative; overflow-x: hidden; background: linear-gradient(180deg, #e8ebe9 0%, #edf1ee 50%, #faf3ec 100%); }
-.login-bg { position: fixed; top: 0; right: 0; bottom: 0; width: min(66vw, 1000px); background: url("images/login-bg.jpg") right top / cover no-repeat;
+.login-bg { position: fixed; top: 0; right: 0; bottom: 0; width: min(66vw, 1000px); background: url("login-bg.jpg") right top / cover no-repeat;
   -webkit-mask-image: linear-gradient(to right, transparent 0, #000 40%); mask-image: linear-gradient(to right, transparent 0, #000 40%); }
 .login-shell { position: relative; z-index: 1; min-height: 100vh; display: flex; flex-direction: column; padding: 16px clamp(16px, 4vw, 56px) 20px; }
 .login-brand { display: flex; justify-content: center; }
